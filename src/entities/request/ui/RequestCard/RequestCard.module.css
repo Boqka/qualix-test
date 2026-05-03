@@ -1,0 +1,81 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: box-shadow 0.15s, border-color 0.15s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #d1d5db;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.date {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.badge.bug {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.badge.feature {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.badge.support {
+  background: #fffbeb;
+  color: #d97706;
+}
+
+.badge.other {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.arrow {
+  color: #9ca3af;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
